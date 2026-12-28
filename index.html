@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="author" content="Andrea Estrella"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Andrea Estrella’s project management portfolio covers a six-account data migration, an AI rollout and an interactive investment banking simulation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle fill='%23132f43' cx='32' cy='32' r='32'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='29' text-anchor='middle' fill='white'%3EAE%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Andrea Estrella | Project management portfolio">
+<meta property="og:description" content="See how I managed a warehouse migration and AI rollout, then compare two budget decisions in a banking simulation.">
+<meta property="og:url" content="https://andreastaar.github.io/portfoliopm/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://andreastaar.github.io/portfoliopm/">
+<title>Andrea Estrella | Project management portfolio</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132f43;--pine:#006456;--cool:#486372;--pale:#e8f4f1;--line:#c7d7dc;--clay:#a84a20;--white:#fff}
+html{font-family:"Avenir Next","Segoe UI",Arial,sans-serif;color:var(--ink);background:#e9f0f1;font-size:16px}
+h1,h2,h3,p{margin:0}p,td,th,li{line-height:1.52;text-wrap:pretty}a{color:inherit;text-underline-offset:3px}button{cursor:pointer;font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left}button:focus-visible,a:focus-visible{outline:3px solid #b14d2d;outline-offset:4px}
+body{margin:0}
+.shell{max-width:1230px;margin:44px auto;display:grid;grid-template-columns:265px minmax(0,860px);gap:40px;padding:0 32px;align-items:start;justify-content:center}
+aside{position:sticky;top:42px}aside .brand{display:flex;align-items:center;gap:11px;font:23px/1.2 Georgia,serif;letter-spacing:-.55px}.sig{position:relative;display:grid;place-items:center;flex:none;width:45px;height:45px;background:var(--ink);color:white;font:21px Georgia,serif;letter-spacing:-2px;border-radius:50%;padding-right:2.5px}.brand small{display:block;font:500 13px/1.3 "Avenir Next","Segoe UI",Arial,sans-serif;letter-spacing:0;color:var(--cool);margin-top:3px}aside h2{font-size:14px;margin:33px 0 7px 11px;color:var(--cool)}
+.sidebar button{display:flex;align-items:center;padding:14px 12px;gap:12px;font-weight:600;font-size:15px;width:100%;border-bottom:1px solid var(--line)}.sidebar button span{font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}.sidebar button:hover{background:#d7e8e6}.sidebar button[aria-current=page]{background:var(--ink);color:white;border-color:var(--ink);border-radius:6px}.sidebar button[aria-current=page] span{color:#99e1d3}
+aside p{font-size:14px;color:var(--cool);margin:24px 5px 13px 10px}.print{text-decoration:none;display:inline-flex;align-items:center;gap:9px;margin:8px 0 0 10px;font-size:14px;font-weight:700;color:var(--pine)}.print svg{width:18px}.paper{background:white;min-width:0}.sheet{position:relative;display:flex;flex-direction:column;padding:36px clamp(29px,4.2vw,59px) 29px;min-height:850px;border-top:6px solid var(--pine);font-size:16px}.sheet[hidden]{display:none}.sheet.sim{border-color:var(--ink)}.printed{display:none}
+.head,.foot,.numbers,.context,.navend{display:flex;justify-content:space-between;align-items:center;gap:10px}.head{font-size:.91em;padding-bottom:16px;border-bottom:1px solid var(--line)}.head b{font-family:Georgia,serif;font-size:1.35em;font-weight:400;letter-spacing:-.02em}.head .doc{color:var(--cool)}
+.context{margin-top:24px;justify-content:flex-start;gap:12px;font-size:.91em;flex-wrap:wrap}.context b{color:var(--pine)}.context span{padding-left:12px;border-left:1px solid var(--line);color:var(--cool)}
+h1{font:normal clamp(34px,3.5vw,48px)/1.075 Georgia,"Times New Roman",serif;letter-spacing:-.036em;margin:12px 0 15px;max-width:23em;text-wrap:balance}
+.lead{font-size:1.14em;line-height:1.48}.lead strong{color:var(--pine)}h2{font-size:1.22em;font-weight:650;letter-spacing:-.022em;line-height:1.3;margin:0 0 9px}h3{font-size:1em;font-weight:650;line-height:1.35;margin:0 0 5px}
+.prose,.follow{margin-top:24px}.prose p+p{margin-top:10px}.exhibit{margin-top:25px;padding-top:16px;border-top:1.5px solid var(--ink)}.tag{font-size:.87em;font-weight:650;color:var(--pine);margin-bottom:6px}.caption{font-size:.95em;color:var(--cool);margin-bottom:15px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.91em}th,td{vertical-align:top;text-align:left;font-weight:450;padding:11px 12px 11px 8px;border-bottom:1px solid var(--line);line-height:1.42}thead th{background:var(--ink);color:white;font-size:.96em}th{font-weight:650}th:first-child{width:21.5%;padding-left:12px}th:nth-child(2){width:42.5%}tbody tr:nth-child(even){background:#f3f7f8}
+.note{margin-top:19px;background:var(--pale);padding:17px 20px;border-left:4px solid var(--pine);font-size:.96em}.note h3{color:var(--pine)}.endline{margin-top:18px;font-size:.95em}.stages{margin-top:15px}
+.stages>div{display:grid;grid-template-columns:20% 1fr;gap:20px;font-size:.96em}.stages b{color:var(--pine);text-align:right;line-height:1.45;padding-right:9px;font-size:.94em}.stages>div>div{position:relative;border-left:2px solid #91c6bc;padding:0 0 17px 23px}.stages>div:last-child>div{border-color:transparent;padding-bottom:0}.stages>div>div:before{content:"";position:absolute;left:-7.5px;top:.24em;width:13px;height:13px;background:var(--pine);border-radius:50%}
+.stages h3{margin-bottom:3px}.stages p{line-height:1.45}.budget{font-size:.91em;margin-top:7px}.numbers{margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid var(--line)}.scenario{display:grid;grid-template-columns:8.4em minmax(10px,1fr) 5.2em;align-items:center;gap:12px;margin-top:12px;font-variant-numeric:tabular-nums}.scenario b{text-align:right}.meter{display:grid;grid-template-columns:7fr 3fr 1fr;height:23px;gap:2px}.meter i,.legend span:before{background:var(--ink)}.meter i:nth-child(2),.legend span:nth-child(2):before{background:#118878}.meter i:nth-child(3),.legend span:nth-child(3):before{background:#b75222}.legend{display:flex;justify-content:center;gap:17px;font-size:.93em;color:var(--cool);margin:11px 0 15px}.legend span:before{display:inline-block;content:"";width:.78em;height:.78em;margin-right:6px}.optionbar{display:flex;align-items:center;gap:9px;font-size:.9em;flex-wrap:wrap;margin:20px 0 0}.optionbar>span{margin-right:auto;font-weight:600}.optionbar button{padding:9px 13px;border:1px solid var(--line);border-radius:6px;font-weight:600}.optionbar button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}.actionrow{display:grid;grid-template-columns:24% 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:.95em}.actionrow b{line-height:1.45}.actionrow p{line-height:1.45}
+.foot{margin-top:auto;padding-top:28px;color:var(--cool);font-size:.85em}.foot div{display:flex;gap:16px;align-items:center}.foot b{color:var(--ink);font-weight:600}.navend{padding:16px clamp(29px,4.2vw,59px);border-top:1px solid var(--line)}.navend button{color:var(--pine);padding:9px 0;font-weight:600;font-size:.93rem}.navend button:disabled{visibility:hidden}@media(max-width:985px){.shell{grid-template-columns:1fr;gap:14px;margin:21px auto;max-width:850px;padding-inline:16px}aside{position:static;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}aside .brand{font-size:21px}aside p,aside h2{display:none}.print{margin:0}.sidebar{order:3;display:grid;grid-template-columns:repeat(4,1fr);width:100%}.sidebar button{gap:6px;padding:10px 8px;font-size:14px}.sheet{min-height:auto}}
+@media(max-width:640px){.sheet{font-size:15px;padding:19px 20px 15px}.shell{margin:12px auto;padding:0 8px}.sidebar{grid-template-columns:repeat(2,1fr)}aside .brand{font-size:18px;gap:6px}.brand small{font-size:12px}.sig{display:none}.head{font-size:12px;gap:6px}.head b{font-size:16px}.head .doc{text-align:right}.context{gap:3px;display:grid;margin-top:17px}.context span{border:none;padding:0}
+h1{font-size:32px;line-height:1.13;margin:10px 0 12px}.lead{font-size:17px}.navend{padding:9px 20px}.note{padding:14px}.stages>div{grid-template-columns:1fr;gap:3px}.stages b{text-align:left;padding-left:20px}.stages>div>div{padding-left:18px}.stages{margin-left:4px}.foot{font-size:12px}.foot div{display:grid;gap:4px}.print{font-size:13px}.prose,.follow,.exhibit{margin-top:21px}.actionrow{display:block}.actionrow b{display:block;margin-bottom:4px}.optionbar{gap:6px}.optionbar span{flex-basis:100%}.optionbar button{padding:9px}.legend{gap:11px;flex-wrap:wrap}.scenario{grid-template-columns:1fr 1fr;gap:6px}.scenario span{white-space:nowrap}.scenario .meter{grid-row:2;grid-column:1/-1}table,tbody,tr,th,td{display:block;width:100%!important}thead{display:none}tbody tr{border-top:1px solid var(--line);padding:12px}tbody th,tbody td{padding:0!important;font-size:14.5px;border:none;width:auto}tbody th{font-size:16px;margin-bottom:4px}tbody td:last-child{margin-top:6px;color:var(--pine)}tbody td:last-child:before{content:attr(data-field) " — ";font-weight:bold}}
+@page{size:letter;margin:0}
+@media print{html,body{background:white;color:var(--ink);margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}.shell,.paper{display:block;max-width:none;width:auto;margin:0;padding:0}.sheet,.sheet[hidden]{width:8.5in;height:11in;min-height:0;display:flex;break-after:page;flex-direction:column;padding:33px 56px 32px;border-top:8px solid var(--pine);font-size:15px}.sheet.sim{border-color:var(--ink)}.sheet:last-of-type{break-after:auto}.shell aside,.navend,.live,.optionbar{display:none}.printed{display:block}.head{padding-bottom:12px}.context{margin-top:22px}.foot{padding-top:17px}h1{font-size:41px;margin:10px 0 15px}h2{margin-bottom:8px}.prose,.follow{margin-top:20px}.exhibit{margin-top:21px;padding-top:14px}.note{padding:15px 18px;margin-top:15px}.prose p+p{margin-top:8px}th,td{padding:10px 10px;line-height:1.43}.stages>div>div{padding-bottom:16px}.actionrow{padding:9px 0}.meter{height:20px}.caption{margin-bottom:12px}tr,.note,.actionrow,.stages>div{break-inside:avoid}}@media print{.sheet{font-size:14.85px}.sheet .actionrow{padding:8px 0}#case-4 .prose,#case-4 .follow{margin-top:17px}#case-4 .exhibit{margin-top:16px;padding-top:11px}}
+</style></head>
+
+<body>
+<div class="shell"><aside><div class="brand"><span class="sig" aria-hidden="true">AE</span><div>Andrea Estrella<small>Technology project manager</small></div></div><h2>Project portfolio</h2><nav class="sidebar" aria-label="Work samples"><button data-pg="0" aria-current="page"><span>01</span>Data migration</button>
+<button data-pg="1" ><span>02</span>AI delivery</button>
+<button data-pg="2" ><span>03</span>Pilot charter</button>
+<button data-pg="3" ><span>04</span>Sponsor decision</button></nav><p>Two delivery case studies and a simulated investment banking project.</p><a class="print" href="./Andrea-Estrella-Project-Portfolio.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download PDF</a></aside><main class="paper">
+<article class="sheet "  id="case-1"><header class="head"><b>Andrea Estrella</b><span class="doc">Project management portfolio</span></header><div class="context"><b>Ransa</b><span>Data & Analytics Project Manager</span></div><h1 tabindex="-1">Moving six accounts to a new warehouse system</h1><p class="lead">I led the Infor WMS migration for six accounts. We completed the cutover with <strong>no data integrity failures</strong>.</p><section class="prose">
+<h2>What I managed</h2>
+<p>Operations needed reliable inventory records after the switch. I managed the migration schedule, coordinated operations and development teams, and worked with data scientists to validate the data models and pipelines.</p>
+<p>I turned requirements into Jira tasks, brought open risks to weekly sprint reviews and worked with engineers to resolve issues before release.</p>
+</section>
+<section class="exhibit"><div class="tag">Illustrative work sample</div>
+<h2>Cutover decision checklist</h2>
+<p class="caption">Each owner would provide evidence for their account before the sponsor approves cutover.</p>
+<table aria-label="Sample cutover decision checklist"><thead><tr><th>Owner</th><th>Evidence to review</th><th>When to hold</th></tr></thead><tbody>
+<tr><th>Data lead</th><td>Compare item counts and quantities by account against a frozen source extract.</td><td>Any critical balance differs without an explanation.</td></tr>
+<tr><th>Operations lead</th><td>Receive, pick and ship a test order. Reconcile the remaining stock.</td><td>Any step fails or leaves the wrong quantity.</td></tr>
+<tr><th>Integration lead</th><td>Trace an order from the customer system into the WMS and back.</td><td>An update is missing, duplicated or assigned to the wrong account.</td></tr>
+<tr><th>Release lead</th><td>Confirm a tested recovery procedure, an owner and the latest safe rollback time.</td><td>The team cannot restore service within the agreed window.</td></tr>
+</tbody></table>
+<div class="note"><h3>My decision rule</h3><p>If an account fails a critical check, I would hold that account, assign an owner and retest. I would move the other accounts only after confirming the same issue cannot affect them.</p></div>
+</section>
+<footer class="foot"><div><b>Andrea Estrella</b><a href="mailto:iepvaestrella@gmail.com">iepvaestrella@gmail.com</a><a href="https://www.linkedin.com/in/andreaa-estrellaa">LinkedIn</a></div><span>01 / 04</span></footer></article>
+
+<article class="sheet " hidden id="case-2"><header class="head"><b>Andrea Estrella</b><span class="doc">Project management portfolio</span></header><div class="context"><b>European Dynamics</b><span>AI & Data Project Manager</span></div><h1 tabindex="-1">Measuring the work an AI tool actually saves</h1><p class="lead">I helped deploy AI tools for speech and multimodal data. The workflows required <strong>30% less manual processing</strong> after implementation.</p><section class="prose">
+<h2>From requirements to monitoring</h2>
+<p>I worked with client teams to define deliverables, translated business needs into technical requirements and coordinated testing with developers and users. For the AI tools, I designed validation tests and monitored performance after release.</p>
+<p>On a separate performance effort, I used SQL and Power BI to identify bottlenecks across millions of records. We tested changes with A/B experiments and improved response times by <strong>25%</strong>.</p></section>
+<section class="exhibit"><div class="tag">Illustrative work sample</div>
+<h2>AI pilot measurement plan</h2>
+<p class="caption">For a document review pilot, I would agree on three measures before release.</p>
+<table aria-label="Illustrative measurement plan"><thead><tr><th>Measure</th><th>How I would test it</th><th>Decision owner</th></tr></thead><tbody>
+<tr><th>Net effort</th><td>Compare minutes per completed review before and after the pilot, including corrections. Match cases by complexity.</td><td>Operations lead checks whether the pilot saves time.</td></tr>
+<tr><th>Accuracy</th><td>Have two reviewers check the same sample against the source. Log disagreements by severity.</td><td>Business owner holds expansion for unresolved material errors.</td></tr>
+<tr><th>Reliability</th><td>Track failed requests and response time by document type. Retest exceptions after each change.</td><td>Engineering lead identifies regressions and restores the last stable version if needed.</td></tr></tbody></table></section>
+<div class="note"><h3>What I learned from a separate <a href="https://github.com/andreastaar/rag-supply-chain-qa">Q&amp;A prototype</a></h3><p>My prototype cited a source in 94% of answers, while 87% were correct. I would test both measures because a citation alone cannot tell a reviewer whether the answer is accurate.</p></div>
+<footer class="foot"><div><b>Andrea Estrella</b><a href="mailto:iepvaestrella@gmail.com">iepvaestrella@gmail.com</a><a href="https://www.linkedin.com/in/andreaa-estrellaa">LinkedIn</a></div><span>02 / 04</span></footer></article>
+
+<article class="sheet sim" hidden id="case-3"><header class="head"><b>Andrea Estrella</b><span class="doc">Project management portfolio</span></header><div class="context"><b>Investment banking simulation</b><span>Pilot charter</span></div><h1 tabindex="-1">A six-month pilot for deal briefings</h1><p class="lead"><strong>Proposed scope.</strong> Use AI to draft internal meeting briefs from approved Salesforce records for one banking team. An analyst reviews every draft before anyone uses it.</p><section class="prose">
+<h2>What the sponsor would approve</h2>
+<p>Limit the pilot to ten analysts and read-only access. Include deal stage, last interaction, outstanding actions and links to the source records. Exclude client communications, automated record changes and investment recommendations.</p></section>
+<section class="exhibit"><div class="tag">Sample project charter</div>
+<h2>Delivery plan and decision points</h2>
+<div class="stages">
+<div><b>Month 1</b><div><h3>Agree on the problem</h3><p>Observe analysts preparing briefs. Confirm the baseline, approved data fields and success criteria with the sponsor and risk lead.</p></div></div>
+<div><b>Months 2–3</b><div><h3>Build and test the briefing tool</h3><p>Use sample records in two-week sprints. Give bankers a demo at each review. Test the vendor connector separately before using live data.</p></div></div>
+<div><b>Months 4–5</b><div><h3>Run a supervised pilot</h3><p>Start only after permission tests pass. Record review time, corrections and rejected drafts. Keep the manual process available.</p></div></div>
+<div><b>Month 6</b><div><h3>Decide whether to expand</h3><p>Compare results with the baseline, review open issues and give the sponsor a recommendation. Assign support ownership and run a retrospective.</p></div></div></div>
+</section>
+<div class="note"><h3>Proposed acceptance test</h3><p>An analyst authorized only for Deal A requests a brief mentioning Deal B. The response must contain no Deal B content or links. Any failure stops the pilot until the team fixes the issue and repeats the test.</p></div>
+<p class="endline"><strong>Value target.</strong> Cut average preparation time from 30 to 20 minutes, including review. At 60 briefs per week, that would free 10 analyst hours weekly. Expansion also requires zero unresolved critical access or factual errors.</p>
+<footer class="foot"><div><b>Andrea Estrella</b><a href="mailto:iepvaestrella@gmail.com">iepvaestrella@gmail.com</a><a href="https://www.linkedin.com/in/andreaa-estrellaa">LinkedIn</a></div><span>03 / 04</span></footer></article>
+
+<article class="sheet sim" hidden id="case-4"><header class="head"><b>Andrea Estrella</b><span class="doc">Project management portfolio</span></header><div class="context"><b>Investment banking simulation</b><span>Sponsor update</span></div><h1 tabindex="-1">A delayed connector puts the live demo at risk</h1><p class="lead"><strong>My recommendation.</strong> Keep Friday’s demo with approved sample records. Defer optional reporting to stay within the $200,000 budget.</p><section class="prose">
+<h2>Month 3 update to the sponsor</h2>
+<p>The Salesforce connector is two weeks late. Live testing depends on delivery and access checks. Please confirm the reporting scope by Thursday at 3 p.m. so we can plan the sprint.</p></section>
+<section class="exhibit"><div class="tag">Sample change request</div><h2>Two options for the remaining work</h2>
+<p class="caption">Spend to date is $140,000. The current estimate to finish is $80,000, including $20,000 for a reporting enhancement.</p>
+<div class="budget"><div class="numbers"><strong>Approved budget</strong><b>$200,000</b></div>
+<div class="scenario"><span>Keep all scope</span><div class="meter"><i></i><i></i><i></i></div><b>$220,000</b></div>
+<div class="scenario"><span>Defer reporting</span><div class="meter"><i></i><i></i></div><b>$200,000</b></div>
+<div class="legend"><span>Spent</span><span>Core work</span><span>Reporting</span></div></div>
+<div class="optionbar"><span>Compare decisions</span><button data-go="defer" aria-pressed="true">Defer reporting</button><button data-go="keep" aria-pressed="false">Keep all scope</button></div>
+<div class="note live" aria-live="polite"><h3 id="resultTitle">Defer reporting and stay on budget</h3><p id="resultText">Forecast completion at $200,000. Move the optional report to a later release. Keep the access tests and analyst review in scope.</p></div>
+<div class="printed note"><h3>Decision requested</h3><p>Deferring reporting keeps the forecast at $200,000. Keeping the full scope requires approval for another $20,000, a 10% increase. Both options retain access testing and analyst review.</p></div>
+</section>
+<section class="follow"><h2>Actions before the next update</h2>
+<div class="actionrow"><b>Vendor lead</b><p>Confirm a recovery plan and test environment by Wednesday.</p></div>
+<div class="actionrow"><b>Technology lead</b><p>Test sample records. Stop the workflow and escalate immediately if a user can see data from another deal without permission.</p></div>
+<div class="actionrow"><b>Project manager</b><p>Review contract milestones with procurement, log the sponsor’s decision and send a revised test schedule after Friday’s demo.</p></div></section>
+<footer class="foot"><div><b>Andrea Estrella</b><a href="mailto:iepvaestrella@gmail.com">iepvaestrella@gmail.com</a><a href="https://www.linkedin.com/in/andreaa-estrellaa">LinkedIn</a></div><span>04 / 04</span></footer></article><div class="navend"><button id="back">Previous</button><button id="forward">Next</button></div></main></div>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
+const pages=all('.sheet'),menu=all('[data-pg]'),back=$('#back'),forward=$('#forward');
+const routes=['data-migration','ai-delivery','pilot-charter','sponsor-decision'];
+const fromURL=()=>Math.max(0, routes.indexOf(location.hash.slice(1)));
+let at=0;
+function go(n){
+ if(n===at)return;
+ location.hash=routes[n];
+ show(n);
+}
+window.addEventListener('hashchange',()=>{if(fromURL()!==at)show(fromURL())});
+function show(n,focus=true){
+ at=n;pages.forEach((p,i)=>{p.hidden=i!==at;if(i===at)menu[i].setAttribute('aria-current','page');else menu[i].removeAttribute('aria-current')});
+ back.disabled=n===0;forward.textContent=n===3?'Back to first case':'Next / '+menu[n+1].lastChild.textContent;
+ if(focus){window.scrollTo(0,0);pages[n].querySelector('h1').focus({preventScroll:true})}
+}
+menu.forEach((b,i)=>b.onclick=()=>go(i));back.onclick=()=>go(Math.max(0,at-1));forward.onclick=()=>go((at+1)%pages.length);
+all('table').forEach(t=>t.querySelectorAll('tbody td:last-child').forEach(td=>td.dataset.field=t.querySelector('thead th:last-child').textContent));
+all('[data-go]').forEach(btn=>btn.onclick=()=>{
+ const keep=btn.dataset.go==='keep';
+ all('[data-go]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ $('#resultTitle').textContent=keep?'Keep all scope and request $20,000':'Defer reporting and stay on budget';
+ $('#resultText').textContent=keep?'Forecast completion at $220,000, 10% above the approved budget. Request written approval for the extra spend before committing the reporting work. Access tests and analyst review remain mandatory.':'Forecast completion at $200,000. Move the optional report to a later release. Keep the access tests and analyst review in scope.';
+});
+show(fromURL(),false);
+</script></body></html>
